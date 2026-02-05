@@ -1,0 +1,59 @@
+@use "../base/variables" as vars;
+
+.inventory-panel {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: vars.$shadow-medium;
+    margin: 20px auto;
+}
+
+// Estilo para el buscador del admin e inventario
+.search-bar {
+    width: 100%;
+    padding: 12px 20px;
+    border: 2px solid vars.$border-color;
+    border-radius: 10px;
+    font-size: 1rem;
+    &:focus { border-color: vars.$color-success; outline: none; }
+}
+
+// Estilos específicos para el Punto de Venta (Caja)
+.pos-search-box {
+    position: relative;
+    margin-bottom: 30px;
+
+    .pos-search {
+        @extend .search-bar;
+        font-size: 1.4rem;
+        border-color: vars.$color-info;
+    }
+
+    .search-dropdown {
+        position: absolute;
+        width: 100%;
+        background: white;
+        border: 1px solid vars.$border-color;
+        border-radius: 0 0 10px 10px;
+        z-index: 1000;
+        box-shadow: vars.$shadow-soft;
+
+        .dropdown-item {
+            padding: 12px 20px;
+            cursor: pointer;
+            border-bottom: 1px solid vars.$border-color;
+            &:hover { background: vars.$color-bg-light; }
+            &:last-child { border-bottom: none; }
+        }
+    }
+}
+
+.pos-total-section {
+    margin-top: 30px;
+    text-align: right;
+    border-top: 2px solid vars.$border-color;
+    padding-top: 20px;
+    
+    h2 { color: vars.$color-admin; margin: 0; }
+    span { font-size: 3rem; font-weight: bold; color: vars.$color-success; }
+}

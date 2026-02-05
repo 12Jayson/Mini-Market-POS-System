@@ -1,0 +1,11 @@
+// 1. Base
+@use 'base/variables';
+@use 'base/reset';
+
+// 2. Componentes
+@use 'components/navbar';
+@use 'components/buttons';
+@use 'components/forms';
+@use 'components/tables';
+@use 'components/dashboard';
+@use 'components/inventory';

@@ -1,0 +1,28 @@
+@use "../base/variables" as vars;
+
+.navbar {
+    background: vars.$color-admin;
+    padding: 1rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+
+    .logo {
+        font-weight: bold;
+        font-size: 1.5rem;
+        text-decoration: none;
+        color: white;
+    }
+
+    .nav-links {
+        display: flex;
+        gap: 20px;
+        a {
+            color: rgba(255, 255, 255, 0.8);
+            text-decoration: none;
+            &:hover { color: white; }
+            &.active { color: vars.$color-success; }
+        }
+    }
+}

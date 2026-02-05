@@ -1,0 +1,56 @@
+@use "../base/variables" as vars;
+
+.table-container {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: vars.$shadow-soft; 
+    margin-top: 20px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 1rem;
+
+    thead tr {
+        background-color: vars.$color-bg-light;
+        border-bottom: 2px solid vars.$border-color;
+        th {
+            padding: 12px 15px;
+            text-align: left;
+            color: vars.$color-admin;
+            font-size: 0.85rem;
+            text-transform: uppercase;
+        }
+    }
+
+    tbody tr {
+        border-bottom: 1px solid vars.$border-color;
+        transition: background 0.2s;
+        &:hover { background-color: rgba(vars.$color-info, 0.03); }
+        
+        td {
+            padding: 15px;
+            color: #4a5568;
+            vertical-align: middle;
+
+            &.total-column {
+                font-weight: bold;
+                color: vars.$color-success;
+                font-size: 1.1rem;
+            }
+        }
+    }
+}
+
+.badge-info {
+    background: #ebf8ff; 
+    color: vars.$color-info;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 0.75rem;
+    font-weight: bold;
+    display: inline-block;
+    &:hover { background: vars.$color-info; color: white; }
+}
